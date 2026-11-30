@@ -1634,33 +1634,47 @@
   },
   {
     "bookSourceComment": "",
-    "bookSourceGroup": "校验可用",
-    "bookSourceName": "♛ 米读小说 #一程",
+    "bookSourceGroup": "🔞",
+    "bookSourceName": "🔞 米读小说②",
     "bookSourceType": 0,
-    "bookSourceUrl": "http://api.midukanshu.com#♤yc",
+    "bookSourceUrl": "https://api.midukanshu.com",
     "bookUrlPattern": "",
-    "customOrder": 705,
+    "customOrder": 691,
     "enabled": true,
     "enabledCookieJar": false,
     "enabledExplore": true,
     "exploreUrl": "",
-    "lastUpdateTime": 1637927576047,
+    "lastUpdateTime": 1681867782571,
     "loginUrl": "",
-    "respondTime": 430,
-    "ruleBookInfo": {},
-    "ruleContent": {
-      "content": "$..content"
+    "respondTime": 572,
+    "ruleBookInfo": {
+      "init": "",
+      "lastChapter": "$.[-1].title"
     },
-    "ruleExplore": {},
+    "ruleContent": {
+      "content": "$..content##\\u0010|（未完待续）",
+      "replaceRegex": ""
+    },
+    "ruleExplore": {
+      "author": "",
+      "bookList": "",
+      "bookUrl": "",
+      "coverUrl": "",
+      "intro": "",
+      "kind": "",
+      "name": "",
+      "wordCount": ""
+    },
+    "ruleReview": {},
     "ruleSearch": {
       "author": "$.author",
       "bookList": "$.data.*",
       "bookUrl": "$.book_id@js:\"https://book.midukanshu.com/book/chapter_list/100/\" + result + \".txt\"",
       "coverUrl": "$.cover",
-      "intro": "$.description##(^|[。！？]+[”」）】]?)##$1<br>",
-      "kind": "$.category&&{$.score}分",
-      "lastChapter": "第{$.chapterNum}章",
-      "name": "$.title",
+      "intro": "$.description",
+      "kind": "{$.score}分&&$..name&&$.category",
+      "lastChapter": "",
+      "name": "$.title##（+.*|.*最新章节|\\(+.*",
       "wordCount": "$.word_count"
     },
     "ruleToc": {
@@ -1670,7 +1684,7 @@
       "isVip": "",
       "updateTime": ""
     },
-    "searchUrl": "/fiction/search/search,{\n  \"method\": \"POST\",\n  \"body\": \"device=865166023475380&app=midu&keyword={{key}}&page={{page}}\"\n}",
+    "searchUrl": "https://apiwz.midukanshu.com/fiction/search/search,{\n  \"method\": \"POST\",\n  \"body\": \"device=865166023475380&app=midu&keyword={{key}}&page={{page-1}}\"\n}",
     "weight": 0
   },
   {
