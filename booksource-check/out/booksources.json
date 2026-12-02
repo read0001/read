@@ -1278,55 +1278,6 @@
     "weight": 0
   },
   {
-    "bookSourceComment": "",
-    "bookSourceGroup": "🔞",
-    "bookSourceName": "☘️🔞BL书阁🔞☘️",
-    "bookSourceType": 0,
-    "bookSourceUrl": "https://www.blshuge.com#响海",
-    "customOrder": 553,
-    "enabled": true,
-    "enabledCookieJar": false,
-    "enabledExplore": true,
-    "exploreUrl": "玄幻::https://www.blshuge.com/sort/1/{{page}}.html\n穿越::https://www.blshuge.com/sort/2/{{page}}.html\n架空::https://www.blshuge.com/sort/3/{{page}}.html\n都市::https://www.blshuge.com/sort/4/{{page}}.html\n言情::https://www.blshuge.com/sort/5/{{page}}.html\n网游::https://www.blshuge.com/sort/6/{{page}}.html\n科幻::https://www.blshuge.com/sort/7/{{page}}.html\n精品::https://www.blshuge.com/sort/8/{{page}}.html\n耽美::https://www.blshuge.com/sort/9/{{page}}.html",
-    "lastUpdateTime": 1694170776917,
-    "respondTime": 7188,
-    "ruleBookInfo": {
-      "author": "class.p_author@text",
-      "coverUrl": "tag.img@src",
-      "intro": "id.bookintro@text",
-      "lastChapter": "id.uptime@tag.span@text",
-      "name": "class.d_title@tag.h1@text",
-      "tocUrl": "text.更多目录@href"
-    },
-    "ruleContent": {
-      "content": "id.TextContent@html"
-    },
-    "ruleExplore": {
-      "bookList": "id.sitebox@tag.dl",
-      "bookUrl": "tag.h3@tag.a@href",
-      "coverUrl": "tag.img@_src",
-      "intro": "class.book_des@text",
-      "kind": "tag.dt@tag.span@text",
-      "name": "tag.h3@tag.a@text"
-    },
-    "ruleReview": {},
-    "ruleSearch": {
-      "bookList": "id.nr",
-      "bookUrl": "tag.h3@tag.a@href",
-      "coverUrl": "tag.img@src",
-      "intro": "class.book_des@text",
-      "kind": "tag.span.0@text",
-      "name": "tag.h3@tag.a.-1@text"
-    },
-    "ruleToc": {
-      "chapterList": "class.chaw_c@tag.li",
-      "chapterName": "tag.a@text",
-      "chapterUrl": "tag.a@href"
-    },
-    "searchUrl": "https://www.blshuge.com/modules/article/search.php,{\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}\"\n}",
-    "weight": 0
-  },
-  {
     "bookSourceComment": "挂代理",
     "bookSourceGroup": "校验可用",
     "bookSourceName": "💯爱下书小说网",
@@ -6969,91 +6920,6 @@
     "_response_time": 1554
   },
   {
-    "bookSourceUrl": "https://www.bqg99.cc/",
-    "bookSourceName": "笔趣阁",
-    "bookSourceGroup": "优选",
-    "bookSourceType": 0,
-    "bookUrlPattern": "",
-    "customOrder": -15952,
-    "enabled": true,
-    "enabledExplore": true,
-    "enabledCookieJar": false,
-    "loginUrl": "",
-    "bookSourceComment": "",
-    "lastUpdateTime": 0,
-    "respondTime": 180000,
-    "weight": 0,
-    "ruleExplore": {},
-    "searchUrl": "https://www.bqg99.cc/s.php?q={{key}}",
-    "ruleSearch": {
-      "bookList": "class.bookbox",
-      "name": "tag.a.1@text",
-      "author": "class.author@text##作者：",
-      "intro": "class.bookinfo@p@text",
-      "kind": "class.cat@text##分类：",
-      "lastChapter": "tag.a.2@text",
-      "bookUrl": "tag.a.1@href",
-      "coverUrl": "class.bookimg@tag.img@src"
-    },
-    "ruleBookInfo": {
-      "name": "class.info@h1@text",
-      "author": "class.small@tag.span.0@text##作者：",
-      "intro": "class.intro@text##简介：",
-      "kind": "class.small@tag.span.1@text&&\nclass.small@tag.span.2@text&&\nclass.small@tag.span.4@text##分类：|状态：|更新时间：",
-      "lastChapter": "class.last@a@text",
-      "coverUrl": "class.cover@tag.img@src"
-    },
-    "ruleToc": {
-      "chapterList": "class.listmain@tag.a",
-      "chapterName": "text",
-      "chapterUrl": "href"
-    },
-    "ruleContent": {
-      "content": "id.content@html##请记住.*cc"
-    },
-    "tag": "♠ 笔趣阁⑪",
-    "searchRule": {
-      "bookList": "class.bookbox",
-      "name": "tag.a.1@text",
-      "author": "class.author@text##作者：",
-      "intro": "class.bookinfo@p@text",
-      "kind": "class.cat@text##分类：",
-      "lastChapter": "tag.a.2@text",
-      "bookUrl": "tag.a.1@href",
-      "coverUrl": "class.bookimg@tag.img@src"
-    },
-    "exploreRule": {},
-    "bookInfoRule": {
-      "name": "class.info@h1@text",
-      "author": "class.small@tag.span.0@text##作者：",
-      "intro": "class.intro@text##简介：",
-      "kind": "class.small@tag.span.1@text&&\nclass.small@tag.span.2@text&&\nclass.small@tag.span.4@text##分类：|状态：|更新时间：",
-      "lastChapter": "class.last@a@text",
-      "coverUrl": "class.cover@tag.img@src"
-    },
-    "tocRule": {
-      "chapterList": "class.listmain@tag.a",
-      "chapterName": "text",
-      "chapterUrl": "href"
-    },
-    "contentRule": {
-      "content": "id.content@html##请记住.*cc"
-    },
-    "loginJs": "",
-    "key": "https://www.bqg99.cc/",
-    "originalName": "♠ 笔趣阁⑪",
-    "normalizedName": "笔趣阁",
-    "_domain": "bqg99.cc",
-    "_name_audit_status": "pure_chinese",
-    "_name_audit_reasons": [],
-    "_adult_hit_reasons": [],
-    "_name_quality_score": 10,
-    "selectionScore": 35.0,
-    "_validation_status": "valid",
-    "_last_validated_at": "2026-10-04T22:32:53.014920",
-    "_response_time": 1902
-  },
-  {
     "bookSourceUrl": "https://www.rourouwu18.com",
     "bookSourceName": "看的书",
     "bookSourceGroup": "涩涩",
@@ -10507,54 +10373,6 @@
       "content": "#cont-body@p@html",
       "nextContentUrl": ".page@li@a@href"
     }
-  },
-  {
-    "bookSourceComment": "",
-    "bookSourceGroup": "笔趣搜索失效",
-    "bookSourceName": "笔趣阁",
-    "bookSourceUrl": "https://www.bqg999.cc#e9440d481b",
-    "bookUrlPattern": "https://www.bqg999.cc/book/\\d+/",
-    "enabled": true,
-    "enabledExplore": true,
-    "exploreUrl": "玄幻小说::/xuanhuan/\n武侠小说::/wuxia/\n都市小说::/dushi/\n历史小说::/lishi/\n网游小说::/wangyou/\n科幻小说::/kehuan/\n女生小说::/nvsheng/",
-    "ruleBookInfo": {
-      "author": "class.small@tag.span.0@text##作者：",
-      "coverUrl": "class.cover@tag.img@src",
-      "intro": "class.intro@text##简介：",
-      "kind": "class.small@tag.span.1@text&&\nclass.small@tag.span.2@text&&\nclass.small@tag.span.4@text##分类：|状态：|更新时间：",
-      "lastChapter": "class.last@a@text##免费章节 |正文卷 |正文 |VIP章节 ",
-      "name": "class.info@h1@text"
-    },
-    "ruleContent": {
-      "content": "id.content@html##请记住.*cc"
-    },
-    "ruleExplore": {
-      "author": "class.s4@text",
-      "bookList": "class.l@li",
-      "bookUrl": "class.s2@a@href",
-      "coverUrl": "class.s2@a@href<js>\nvar id = result.match(/(\\d+)\\/?$/)[1];\n'https://www.bqg999.cc/bookimages/'+id+'.jpg';\n</js>",
-      "kind": "class.s5@text",
-      "lastChapter": "class.s3@a@text",
-      "name": "class.s2@a@text##\\（.*|\\(.*|免费阅读|全文.*阅读|最新章节|笔趣阁|小说"
-    },
-    "ruleSearch": {
-      "author": "class.author@text##作者：",
-      "bookList": "class.bookbox",
-      "bookUrl": "tag.a.1@href",
-      "coverUrl": "class.bookimg@tag.img@src",
-      "intro": "class.bookinfo@p@text",
-      "kind": "class.cat@text##分类：",
-      "lastChapter": "tag.a.2@text##免费章节 |正文卷 |正文 |VIP章节 ",
-      "name": "tag.a.1@text"
-    },
-    "ruleToc": {
-      "chapterList": "class.listmain@tag.a",
-      "chapterName": "text",
-      "chapterUrl": "href"
-    },
-    "searchUrl": "/s.php?q={{key}}",
-    "weight": 56,
-    "customOrder": 999999999
   },
   {
     "bookSourceGroup": "发现目录失效06开车源061成长",
