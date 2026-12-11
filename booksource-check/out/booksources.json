@@ -2236,6 +2236,60 @@
     "weight": 0
   },
   {
+    "bookSourceComment": "如果加载详细信息，书源反应超级慢(系菜鸟，技术有限)\n所以使用体验参差不齐😂\n建议使用前十个发现找书(信息会多一点，有封面)",
+    "bookSourceGroup": "校验可用",
+    "bookSourceName": "御书屋",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://m.po18xs.com",
+    "customOrder": 929,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": true,
+    "exploreUrl": "[{\"title\":\"玄幻奇幻\",\"url\":\"https://m.po18xs.com/sort/1_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"武侠仙侠\",\"url\":\"https://m.po18xs.com/sort/2_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"都市言情\",\"url\":\"https://m.po18xs.com/sort/3_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"科幻网游\",\"url\":\"https://m.po18xs.com/sort/4_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"惊悚悬疑\",\"url\":\"https://m.po18xs.com/sort/5_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"耽美同人\",\"url\":\"https://m.po18xs.com/sort/6_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"穿越架空\",\"url\":\"https://m.po18xs.com/sort/7_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"高辣浓情\",\"url\":\"https://m.po18xs.com/sort/8_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"禁忌百合\",\"url\":\"https://m.po18xs.com/sort/9_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"精品文学\",\"url\":\"https://m.po18xs.com/sort/10_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"完本小说\",\"url\":\"https://m.po18xs.com/full/{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"日点击榜\",\"url\":\"https://m.po18xs.com/top/dayvisit_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"周点击榜\",\"url\":\"https://m.po18xs.com/top/weekvisit_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"月点击榜\",\"url\":\"https://m.po18xs.com/top/monthvisit_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"总点击榜\",\"url\":\"https://m.po18xs.com/top/allvisit_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"总收藏榜\",\"url\":\"https://m.po18xs.com/top/goodnum_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"字数排行\",\"url\":\"https://m.po18xs.com/top/size_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"日推荐榜\",\"url\":\"https://m.po18xs.com/top/dayvote_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"周推荐榜\",\"url\":\"https://m.po18xs.com/top/weekvote_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"月推荐榜\",\"url\":\"https://m.po18xs.com/top/monthvote_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"总推荐榜\",\"url\":\"https://m.po18xs.com/top/allvote_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"最新入库\",\"url\":\"https://m.po18xs.com/top/postdate_{{page}}/\",\"style\":{\"layout_flexGrow\":1}},{\"title\":\"最近更新\",\"url\":\"https://m.po18xs.com/top/lastupdate_{{page}}/\",\"style\":{\"layout_flexGrow\":1}}]",
+    "lastUpdateTime": 1632577300901,
+    "respondTime": 6970,
+    "ruleBookInfo": {
+      "author": ".infotype@p.0@a@text",
+      "coverUrl": ".pic@img@src",
+      "intro": ".intro@p@text",
+      "kind": ".infotype@p.1@text##类型：",
+      "lastChapter": "{{@.infotype@p.3@text}}▪️{{@.infotype@p.2@text}}##最新章节：|更新时间：20",
+      "name": "h3@text",
+      "tocUrl": "text.章节目录@href"
+    },
+    "ruleContent": {
+      "content": "#novelcontent@p.0@html"
+    },
+    "ruleExplore": {
+      "author": ".author@text||.p3@text",
+      "bookList": ".article||.full_content||.articlegeneral",
+      "bookUrl": "a.0@href",
+      "coverUrl": "img@src",
+      "intro": ".simple@text",
+      "kind": ".p1@text##\\[|\\]",
+      "lastChapter": "",
+      "name": "h6@text||.p2@a@text"
+    },
+    "ruleSearch": {
+      "author": "span@text",
+      "bookList": ".sone",
+      "bookUrl": "a.0@href",
+      "coverUrl": "",
+      "intro": "",
+      "kind": "",
+      "lastChapter": "",
+      "name": "a.0@text"
+    },
+    "ruleToc": {
+      "chapterList": ".chapters@li",
+      "chapterName": "a@text",
+      "chapterUrl": "a@href",
+      "nextTocUrl": "text.下一页@href"
+    },
+    "searchUrl": "https://m.po18xs.com/s.php,{\n'charset': 'gbk',\n'method': 'POST',\n'body': 's={{key}}&type=articlename'\n}",
+    "weight": 0
+  },
+  {
     "bookSourceComment": "",
     "bookSourceGroup": "校验可用",
     "bookSourceName": "🌙企鹅读书",
@@ -6787,48 +6841,6 @@
     "ruleContent": {
       "content": "#content > :not([class])@html##{{chapter.title}}",
       "nextContentUrl": "#page_next a@href"
-    }
-  },
-  {
-    "bookSourceUrl": "https://www.xiaoshuouu.com",
-    "bookSourceName": "幽幽",
-    "bookSourceGroup": "综合",
-    "bookSourceComment": "by:繁華落盡終成殤",
-    "exploreUrl": "@js:\nvar result = [];\nvar push = (title, url, size) => result.push({\n    \"title\": title,\n    \"url\": url,\n    \"style\": {\n        \"layout_flexGrow\": 1,\n        \"layout_flexBasisPercent\": size\n    }\n});\nvar tag = java.ajax(\"https://www.xiaoshuouu.com\");\nif (tag) {\n    var a = org.jsoup.Jsoup.parse(tag).select(\".nav li a\");\n    result.push({\n        \"title\": \"🔥分类小说🔥\",\n        \"url\": null,\n        \"style\": {\n            \"layout_flexGrow\": 1,\n            \"layout_flexBasisPercent\": 1\n        }\n    });\n    \n    push(\"全本小说\",`/quanben/category/{{page}}/`,0.33);\n    \n    var subResult = [];\n    for (var i in a) {\n        var title = a[i].text();\n        var url = a[i].attr(\"href\");\n        var size = 0.33;\n        title = String(title).replace(/\\s/g, \"\");\n        url = baseUrl+String(url).replace(/\\d+\\/$/, \"{{page}}/\");\n       {\n            subResult.push({\n                \"title\": title,\n                \"url\": url,\n                \"style\": {\n                    \"layout_flexGrow\": 1,\n                    \"layout_flexBasisPercent\": size\n                }\n            }); \n         }\n       } \n    \n    if (subResult.length > 0) {\n        if (subResult[0].title === \"首页\") {\n            subResult.shift();\n        }\n    }\n    if (subResult.length > 5) {\n        subResult.length = subResult.length -4;\n    } else {\n        subResult = [];\n    }\n    result = result.concat(subResult);\n} \nJSON.stringify(result);",
-    "searchUrl": "https://www.xiaoshuouu.com/search/,{\n  \"body\": \"searchkey={{key}}\",\n  \"method\": \"POST\"\n}",
-    "bookSourceType": 0,
-    "customOrder": 630,
-    "lastUpdateTime": 1753772634997,
-    "respondTime": 180000,
-    "weight": 0,
-    "enabled": true,
-    "enabledExplore": true,
-    "enabledCookieJar": false,
-    "ruleSearch": {
-      "author": ".s4@text",
-      "bookList": ".txt-list-row5@li!0",
-      "bookUrl": "a.0@href",
-      "kind": ".s1,.s5@text##\\[|\\]",
-      "lastChapter": ".s3@a@text",
-      "name": ".s2@text"
-    },
-    "ruleBookInfo": {
-      "author": "author",
-      "coverUrl": "cover",
-      "init": "@js:\n(function(){\n    let doc = org.jsoup.Jsoup.parse(result)\n    let og = (selector) => doc.select('[property=\"og:' + selector + '\"]').attr('content')\n    return {\n        name: og('novel:book_name'),\n        author: og('novel:author'),\n        kind: og('novel:category')\n        +'•'+og('novel:status')\n      +'•'+String(og('novel:update_time')),\n        lastest: og('novel:lastest_chapter_name'),\n        cover: og('image'),\n        intro: og('description'),\n        url:og('novel:read_url')\n    }\n})()",
-      "intro": "intro",
-      "kind": "kind",
-      "lastChapter": "lastest",
-      "name": "name"
-    },
-    "ruleToc": {
-      "chapterList": "class.section-list fix.1@li@a",
-      "chapterName": "text",
-      "chapterUrl": "href"
-    },
-    "ruleContent": {
-      "content": "#content@p!0@html",
-      "nextContentUrl": "#next_url@href"
     }
   },
   {
