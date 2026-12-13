@@ -879,6 +879,61 @@
   {
     "bookSourceComment": "",
     "bookSourceGroup": "校验可用",
+    "bookSourceName": "👔 日居月诸",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://m.po18yu.com",
+    "customOrder": 448,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": true,
+    "exploreUrl": "[{\"title\":\"排  行\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},\n{\"title\":\"总推荐榜\",\"url\":\"https://m.po18yu.com/ranks/allvote/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"总收藏榜\",\"url\":\"https://m.po18yu.com/ranks/goodnum/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"总点击榜\",\"url\":\"https://m.po18yu.com/ranks/allvisit/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"月点击榜\",\"url\":\"https://m.po18yu.com/ranks/monthvisit/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"周点击榜\",\"url\":\"https://m.po18yu.com/ranks/weekvisit/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"最新入库\",\"url\":\"https://m.po18yu.com/ranks/postdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"最近更新\",\"url\":\"https://m.po18yu.com/ranks/lastupdate/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"本站推荐\",\"url\":\"https://m.po18yu.com/ranks/toptime/{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"全本小说\",\"url\":\"https://m.po18yu.com/quanben.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"书  库\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},\n{\"title\":\"都 市\",\"url\":\"https://m.po18yu.com/category/1_0_0_0_goodnum_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"浓 情\",\"url\":\"https://m.po18yu.com/category/2_0_0_0_goodnum_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"言 情\",\"url\":\"https://m.po18yu.com/category/3_0_0_0_goodnum_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"校 园\",\"url\":\"https://m.po18yu.com/category/4_0_0_0_goodnum_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"武 侠\",\"url\":\"https://m.po18yu.com/category/5_0_0_0_goodnum_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"玄 幻\",\"url\":\"https://m.po18yu.com/category/6_0_0_0_goodnum_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"穿 越\",\"url\":\"https://m.po18yu.com/category/7_0_0_0_goodnum_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"惊 悚\",\"url\":\"https://m.po18yu.com/category/8_0_0_0_goodnum_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"悬 疑\",\"url\":\"https://m.po18yu.com/category/9_0_0_0_goodnum_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"重 生\",\"url\":\"https://m.po18yu.com/category/10_0_0_0_goodnum_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"历 史\",\"url\":\"https://m.po18yu.com/category/11_0_0_0_goodnum_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},\n{\"title\":\"其 他\",\"url\":\"https://m.po18yu.com/category/12_0_0_0_goodnum_{{page}}.html\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}}]",
+    "lastUpdateTime": 1681058433636,
+    "respondTime": 5548,
+    "ruleBookInfo": {
+      "init": "",
+      "intro": "class.h3_rf creat_time@text&&class.book_desc@html@js:result.replace(/^/,'    ')",
+      "kind": "class.qtxx@tag.p.1@text&&class.state@text##类别：|中",
+      "lastChapter": "class.h3_rf new_time.0@text&&class.h3_rf creat_time@text##更新时间：\n<js>result.replace(/(.*)\\s/,'$1 • ')</js>",
+      "tocUrl": "text.更多章节@href",
+      "wordCount": "class.qtxx@tag.p.2@text##总字数："
+    },
+    "ruleContent": {
+      "content": "id.rd-txt@html",
+      "nextContentUrl": "text.下一页@href",
+      "replaceRegex": "##\\s*>>本章未完.*继续阅读\\s*"
+    },
+    "ruleExplore": {
+      "author": "class.book-author@text",
+      "bookList": "class.book-li",
+      "bookUrl": "a@href",
+      "coverUrl": "@js:'https://m.kanshujun.com/style/noimg.jpg'",
+      "intro": "class.book-intro@html",
+      "kind": "class.sk_b_span@text&&tag.i@text##\\s\\|\\s(连载|全本)",
+      "name": "class.book-title@text##_.*",
+      "wordCount": "class.tag-small blue@text"
+    },
+    "ruleReview": {},
+    "ruleSearch": {
+      "author": "class.book-author@text||class.aut@text",
+      "bookList": "class.book-li||class.book_inf",
+      "bookUrl": "a@href",
+      "coverUrl": "@js:'https://m.kanshujun.com/style/noimg.jpg'",
+      "intro": "",
+      "kind": "class.sk_b_span@text&&tag.i@text##\\s\\|\\s(连载|全本)",
+      "name": "class.book-title@text||h3@text",
+      "wordCount": "class.tag-small blue@text||class.qtxx@tag.p.2@text##总字数："
+    },
+    "ruleToc": {
+      "chapterList": "class.mulu_uld@tag.li",
+      "chapterName": "tag.a@text##>|Po18tV.CoM",
+      "chapterUrl": "tag.a@href"
+    },
+    "searchUrl": "https://m.po18yu.com/modules/article/search.php?searchkey={{key}}&submit=%CC%E1%BD%BB,{\"charset\":\"gbk\"}",
+    "weight": 0
+  },
+  {
+    "bookSourceComment": "",
+    "bookSourceGroup": "校验可用",
     "bookSourceName": "👔 佩蒲斐榕",
     "bookSourceType": 0,
     "bookSourceUrl": "https://m.popofree.com",
@@ -1275,55 +1330,6 @@
       "chapterUrl": "tag.a@href"
     },
     "searchUrl": "http://www.23us.tw/modules/article/search.php?q={{key}}",
-    "weight": 0
-  },
-  {
-    "bookSourceComment": "",
-    "bookSourceGroup": "🔞",
-    "bookSourceName": "☘️🔞BL书阁🔞☘️",
-    "bookSourceType": 0,
-    "bookSourceUrl": "https://www.blshuge.com#响海",
-    "customOrder": 553,
-    "enabled": true,
-    "enabledCookieJar": false,
-    "enabledExplore": true,
-    "exploreUrl": "玄幻::https://www.blshuge.com/sort/1/{{page}}.html\n穿越::https://www.blshuge.com/sort/2/{{page}}.html\n架空::https://www.blshuge.com/sort/3/{{page}}.html\n都市::https://www.blshuge.com/sort/4/{{page}}.html\n言情::https://www.blshuge.com/sort/5/{{page}}.html\n网游::https://www.blshuge.com/sort/6/{{page}}.html\n科幻::https://www.blshuge.com/sort/7/{{page}}.html\n精品::https://www.blshuge.com/sort/8/{{page}}.html\n耽美::https://www.blshuge.com/sort/9/{{page}}.html",
-    "lastUpdateTime": 1694170776917,
-    "respondTime": 7188,
-    "ruleBookInfo": {
-      "author": "class.p_author@text",
-      "coverUrl": "tag.img@src",
-      "intro": "id.bookintro@text",
-      "lastChapter": "id.uptime@tag.span@text",
-      "name": "class.d_title@tag.h1@text",
-      "tocUrl": "text.更多目录@href"
-    },
-    "ruleContent": {
-      "content": "id.TextContent@html"
-    },
-    "ruleExplore": {
-      "bookList": "id.sitebox@tag.dl",
-      "bookUrl": "tag.h3@tag.a@href",
-      "coverUrl": "tag.img@_src",
-      "intro": "class.book_des@text",
-      "kind": "tag.dt@tag.span@text",
-      "name": "tag.h3@tag.a@text"
-    },
-    "ruleReview": {},
-    "ruleSearch": {
-      "bookList": "id.nr",
-      "bookUrl": "tag.h3@tag.a@href",
-      "coverUrl": "tag.img@src",
-      "intro": "class.book_des@text",
-      "kind": "tag.span.0@text",
-      "name": "tag.h3@tag.a.-1@text"
-    },
-    "ruleToc": {
-      "chapterList": "class.chaw_c@tag.li",
-      "chapterName": "tag.a@text",
-      "chapterUrl": "tag.a@href"
-    },
-    "searchUrl": "https://www.blshuge.com/modules/article/search.php,{\n\"method\": \"POST\",\n\"body\": \"searchkey={{key}}\"\n}",
     "weight": 0
   },
   {
@@ -9321,40 +9327,6 @@
     }
   },
   {
-    "bookSourceUrl": "http://www.azycjd.com-a",
-    "bookSourceName": "安之原创",
-    "bookSourceGroup": "-------",
-    "bookSourceComment": "",
-    "searchUrl": "http://www.azycjd.com/webnovelmis/mobile/msearchresult,{\n  \"method\": \"POST\",\n  \"body\": \"searchtxts={{key}}\"\n}",
-    "bookSourceType": 0,
-    "customOrder": 5326,
-    "lastUpdateTime": 1732129192064,
-    "respondTime": 3733,
-    "weight": 0,
-    "enabled": true,
-    "enabledExplore": true,
-    "enabledCookieJar": false,
-    "ruleSearch": {
-      "author": "class.novel_items@tag.p.0@text",
-      "bookList": "class.list_main@tag.li",
-      "bookUrl": "tag.a@href",
-      "coverUrl": "tag.img@src",
-      "kind": "tag.span.0@text",
-      "name": "class.novel_items@tag.h3.0@text"
-    },
-    "ruleBookInfo": {
-      "intro": "class.top_main.0@tag.p@text"
-    },
-    "ruleToc": {
-      "chapterList": "class.top_main chapter",
-      "chapterName": "tag.a@text",
-      "chapterUrl": "tag.a@href"
-    },
-    "ruleContent": {
-      "content": "class.novel@tag.p@text"
-    }
-  },
-  {
     "bookSourceUrl": "https://www.biqusan.com",
     "bookSourceName": "笔趣阁",
     "bookSourceGroup": "笔趣阁",
@@ -10032,40 +10004,6 @@
     "searchUrl": "https://api.rouwenapp.com/reader/book/search?app_key=4037465544&page=<{{page}}>&keyword={{key}}&bookSource=read52v2",
     "variableComment": "",
     "weight": 1
-  },
-  {
-    "bookSourceUrl": "http://www.azycjd.com-1",
-    "bookSourceName": "安之原创基地💯",
-    "bookSourceGroup": "【🈵♥🈵💯】231123千组1",
-    "bookSourceComment": "",
-    "searchUrl": "http://www.azycjd.com/webnovelmis/mobile/msearchresult,{\n  \"method\": \"POST\",\n  \"body\": \"searchtxts={{key}}\"\n}",
-    "bookSourceType": 0,
-    "customOrder": 5178,
-    "lastUpdateTime": 0,
-    "respondTime": 1271,
-    "weight": 0,
-    "enabled": true,
-    "enabledExplore": true,
-    "enabledCookieJar": false,
-    "ruleSearch": {
-      "author": "class.novel_items@tag.p.0@text",
-      "bookList": "class.list_main@tag.li",
-      "bookUrl": "tag.a@href",
-      "coverUrl": "tag.img@src",
-      "kind": "tag.span.0@text",
-      "name": "class.novel_items@tag.h3.0@text"
-    },
-    "ruleBookInfo": {
-      "intro": "class.top_main.0@tag.p@text"
-    },
-    "ruleToc": {
-      "chapterList": "class.top_main chapter",
-      "chapterName": "tag.a@text",
-      "chapterUrl": "tag.a@href"
-    },
-    "ruleContent": {
-      "content": "class.novel@tag.p@text"
-    }
   },
   {
     "ruleExplore": {
